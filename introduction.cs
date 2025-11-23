@@ -12,8 +12,6 @@ Console.Write("This is the second line");
 
 Console.WriteLine();
 
-// lesson 2
-
 Console.WriteLine('t'); // char literal with sinlge 'quotes'
 Console.WriteLine(56); // int literal
 
@@ -27,6 +25,8 @@ Console.WriteLine();
 
 Console.WriteLine(true); // bool literal
 Console.WriteLine(false);
+
+// lesson 2
 
 string firstName; // variable declaration (data type required)
 firstName = "John"; // variable assignment
@@ -54,3 +54,30 @@ Console.Write(" messages in your inbox. ");
 Console.Write("The temperature is ");
 Console.Write(temperature);
 Console.WriteLine(" degrees celsius.");
+
+// lesson 3
+
+Console.Write("Hello\nWorld\n"); // newline escape sequence
+Console.Write("Hello\tWorld\n"); // tab escape sequence
+Console.Write("Hello\\World\n"); // backslash escape sequence
+Console.Write("Hello\"World\n"); // double quote escape sequence
+
+Console.WriteLine(@"This is a verbatim string.
+
+All white space and backslashes \ are preserved.");
+
+Console.WriteLine("Hello" + name); // string concatenation
+
+Console.WriteLine($"Hello {name}"); // string interpolation
+
+Console.WriteLine($@"Hello
+{name}"); // verbatim string interpolation
+
+string projectName = "ACME";
+string russianMessage = "\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u0432\u044b\u0432\u043e\u0434";
+
+Console.WriteLine($@"View English Output:
+    c:\Excercise\{projectName}\data.txt");
+
+Console.WriteLine($@"{russianMessage}:
+    c:\Excercise\{projectName}\ru-RU\data.txt");
