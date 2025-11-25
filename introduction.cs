@@ -1,4 +1,4 @@
-// lesson 1
+// lesson 1 - Write your first C# Code
 
 // Console.WriteLine("Hello, World!");
 
@@ -26,7 +26,7 @@ Console.WriteLine();
 Console.WriteLine(true); // bool literal
 Console.WriteLine(false);
 
-// lesson 2
+// lesson 2 - Store and Retrieve Data
 
 string firstName; // variable declaration (data type required)
 firstName = "John"; // variable assignment
@@ -55,7 +55,7 @@ Console.Write("The temperature is ");
 Console.Write(temperature);
 Console.WriteLine(" degrees celsius.");
 
-// lesson 3
+// lesson 3 - Perform Basic String Formatting
 
 Console.Write("Hello\nWorld\n"); // newline escape sequence
 Console.Write("Hello\tWorld\n"); // tab escape sequence
@@ -81,3 +81,53 @@ Console.WriteLine($@"View English Output:
 
 Console.WriteLine($@"{russianMessage}:
     c:\Excercise\{projectName}\ru-RU\data.txt");
+
+// lesson 4 - Perform Basic Operations
+
+int firstNumber = 3;
+int secondNumber = 4;
+Console.WriteLine(firstNumber + secondNumber); // basic addition
+
+Console.WriteLine(name + secondNumber); // concat takes over for strings
+Console.WriteLine(name + firstNumber + secondNumber); // concat takes over for strings
+
+Console.WriteLine(name + (firstNumber + secondNumber)); // operand works in brackets and then concat
+
+int sum = 7 + 5;
+int difference = 7 - 5;
+int product = 7 * 5;
+decimal quotient = 7m / 5; // decimal delclaration required where result is a decimal
+// at least one of the operands is required to be a decimal to operation properly
+
+Console.WriteLine("Sum: " + sum);
+Console.WriteLine("Difference: " + difference);
+Console.WriteLine("Product: " + product);
+Console.WriteLine("Quotient: " + quotient);
+
+Console.WriteLine(firstNumber / (decimal)secondNumber); // cast an int to decimal
+
+Console.WriteLine($"Modulus of 200 / 5 : {200 % 5}"); // modulus for remainder
+Console.WriteLine($"Modulus of 7 / 5 : {7 % 5}");
+
+// incremential operators
+firstNumber++;
+firstNumber += 1;
+firstNumber -= 1;
+firstNumber *= 2;
+firstNumber /= 2;
+firstNumber %= 2;
+
+// position of the ++ and -- operator is important
+
+firstNumber++;
+// postfix operator is after the variable
+// the increment is executed after the variable is retreieved
+
+++firstNumber;
+// prefix operator is before the variable
+// the increment is executed before the variable is retreieved
+
+int fahrenheit = 94;
+
+decimal celsius = (fahrenheit - 32) * (5m / 9m);
+Console.WriteLine($"The temperature in Celsius is: {celsius}");
