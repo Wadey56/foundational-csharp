@@ -1,0 +1,15 @@
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\bin\Debug\net10.0\ArrayBasics.exe
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\bin\Debug\net10.0\ArrayBasics.deps.json
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\bin\Debug\net10.0\ArrayBasics.runtimeconfig.json
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\bin\Debug\net10.0\ArrayBasics.dll
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\bin\Debug\net10.0\ArrayBasics.pdb
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.AssemblyInfoInputs.cache
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.AssemblyInfo.cs
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.csproj.CoreCompileInputs.cache
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.sourcelink.json
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.dll
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\refint\ArrayBasics.dll
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.pdb
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ArrayBasics.genruntimeconfig.cache
+C:\Users\User\repos\foundational-csharp\CsharpProjects\ArrayBasics\obj\Debug\net10.0\ref\ArrayBasics.dll
