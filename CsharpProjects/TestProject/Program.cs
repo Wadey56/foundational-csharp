@@ -68,41 +68,89 @@
 //     Console.WriteLine("You win a kitten!");
 // }
 
-Random random = new Random();
-int daysUntilExpiration = random.Next(12);
-int discountPercentage = 0;
+// Random random = new Random();
+// int daysUntilExpiration = random.Next(12);
+// int discountPercentage = 0;
 
-// Your code goes here
+// // Your code goes here
 
-if (daysUntilExpiration <= 10)
-{
-    if (daysUntilExpiration <= 5)
-    {
-        discountPercentage = 10;
+// if (daysUntilExpiration <= 10)
+// {
+//     if (daysUntilExpiration <= 5)
+//     {
+//         discountPercentage = 10;
 
-        if (daysUntilExpiration <= 1)
-        {
-            discountPercentage = 20;
-            if (daysUntilExpiration == 0)
-            {
-                Console.WriteLine("Your subscription has expired.");
+//         if (daysUntilExpiration <= 1)
+//         {
+//             discountPercentage = 20;
+//             if (daysUntilExpiration == 0)
+//             {
+//                 Console.WriteLine("Your subscription has expired.");
 
-            }
-            else
-            {
-                Console.WriteLine("Your subscription expires within a day!");
-                Console.WriteLine($"Renew now and save {discountPercentage}%!");
-            }
-        }
-        else
-        {
-            Console.WriteLine($"Your subscription expires in {daysUntilExpiration} days.");
-            Console.WriteLine($"Renew now and save {discountPercentage}%!");
-        }
-    }
-    else
-    {
-        Console.WriteLine("Your subscription will expire soon. Renew now!");
-    }
-}
+//             }
+//             else
+//             {
+//                 Console.WriteLine("Your subscription expires within a day!");
+//                 Console.WriteLine($"Renew now and save {discountPercentage}%!");
+//             }
+//         }
+//         else
+//         {
+//             Console.WriteLine($"Your subscription expires in {daysUntilExpiration} days.");
+//             Console.WriteLine($"Renew now and save {discountPercentage}%!");
+//         }
+//     }
+//     else
+//     {
+//         Console.WriteLine("Your subscription will expire soon. Renew now!");
+//     }
+// }
 
+// Console.WriteLine("a" == "a");
+// Console.WriteLine("a" == "A");
+// Console.WriteLine(1 == 2);
+
+// string myValue = "a";
+// Console.WriteLine(myValue == "a");
+
+// string value1 = " a";
+// string value2 = "A";
+// Console.WriteLine(value1.Trim().ToLower() == value2.Trim().ToLower());
+
+// Console.WriteLine("a" != "a");
+// Console.WriteLine("a" != "A");
+// Console.WriteLine(1 != 2);
+
+// string myValue = "a";
+// Console.WriteLine(myValue != "a");
+
+// string pangram = "The quick brown fox jumps over the lazy dog.";
+// Console.WriteLine(pangram.Contains("fox"));
+// Console.WriteLine(pangram.Contains("cow"));
+
+// int saleAmount = 1001;
+// int discount = saleAmount > 1000 ? 100 : 50;
+// Console.WriteLine($"Discount: {discount}");
+
+// int saleAmount = 1001;
+// Console.WriteLine($"Discount: {(saleAmount > 1000 ? 100 : 50)}");
+
+// Random coin = new Random();
+// int coinFace = coin.Next(2);
+// Console.WriteLine($"{(coinFace == 0 ? "Heads" : "Tails")}");
+
+// string permission = "Admin|Manager";
+// int level = 30;
+
+// if (permission.Contains("Admin"))
+// {
+//     Console.WriteLine($"{(level > 55 ? "Welcome, Super Admin user." : "Welcome, Admin user.")}");
+// }
+// else if (permission.Contains("Manager"))
+// {
+//     Console.WriteLine($"{(level >= 20 ? "Contact an Admin for access." : "You do not have sufficient privileges.")}");
+// }
+// else
+// {
+//     Console.WriteLine("You do not have sufficient privileges.");
+// }
