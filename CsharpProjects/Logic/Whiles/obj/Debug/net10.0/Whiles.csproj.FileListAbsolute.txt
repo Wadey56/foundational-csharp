@@ -1,0 +1,15 @@
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\bin\Debug\net10.0\Whiles.exe
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\bin\Debug\net10.0\Whiles.deps.json
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\bin\Debug\net10.0\Whiles.runtimeconfig.json
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\bin\Debug\net10.0\Whiles.dll
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\bin\Debug\net10.0\Whiles.pdb
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.AssemblyInfoInputs.cache
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.AssemblyInfo.cs
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.csproj.CoreCompileInputs.cache
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.sourcelink.json
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.dll
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\refint\Whiles.dll
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.pdb
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\Whiles.genruntimeconfig.cache
+C:\Users\User\repos\foundational-csharp\CsharpProjects\Logic\Whiles\obj\Debug\net10.0\ref\Whiles.dll
